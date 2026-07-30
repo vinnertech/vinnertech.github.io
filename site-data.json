@@ -1,0 +1,579 @@
+{
+  "seo": {
+    "title": "VinnerTECH Solution - Your Trusted Software Development Partner",
+    "description": "VinnerTECH Solution is an innovative software development startup specializing in modern web, enterprise applications, and cloud solutions using Microsoft Technologies.",
+    "keywords": "software startup, .NET Core, custom software, web development, enterprise apps, Azure cloud, IT services, VinnerTECH",
+    "author": "VinnerTECH Solution",
+    "canonical": "https://vinnertech.com",
+    "ogImage": "https://vinnertech.com/assets/og-image.jpg"
+  },
+  "company": {
+    "name": "VinnerTECH",
+    "tagline": "Bringing Your Digital Ideas to Life",
+    "description": "We are a passionate team of software engineers ready to build your next big idea. As a dynamic startup, we bring fresh perspectives, modern technology, and deep dedication to every project we undertake. We focus on creating secure, fast, and user-friendly software that solves real business problems."
+  },
+  "theme": {
+    "primaryColor": "#4F46E5",
+    "secondaryColor": "#EC4899",
+    "accentColor": "#8B5CF6",
+    "darkColor": "#111827",
+    "bgColor": "#F9FAFB",
+    "whiteColor": "#FFFFFF",
+    "successColor": "#10B981",
+    "warningColor": "#F59E0B",
+    "dangerColor": "#EF4444"
+  },
+  "settings": {
+    "enableDarkModeToggle": true,
+    "enableAnimations": true,
+    "enableSmoothScroll": true
+  },
+  "contact": {
+    "email": "vinnertech@gmail.com",
+    "phone": "+91 9153822228",
+    "whatsapp": "+919153822228",
+    "address": "Pune, Maharashtra-411061",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.63929062107!2d-122.08624618469247!3d37.42199987982514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fba02425def01%3A0x8e83348123284ff3!2sGoogleplex!5e0!3m2!1sen!2sus!4v1628120000000!5m2!1sen!2sus",
+    "businessHours": "Mon - Sat: 9:00 AM - 9:00 PM (IST)"
+  },
+  "social": [],
+  "navigation": [
+    {
+      "label": "Home",
+      "link": "#home"
+    },
+    {
+      "label": "About",
+      "link": "#about"
+    },
+    {
+      "label": "Services",
+      "link": "#services"
+    },
+    {
+      "label": "Technologies",
+      "link": "#industries"
+    },
+    {
+      "label": "Process",
+      "link": "#why-choose-us"
+    },
+    {
+      "label": "Contact",
+      "link": "#contact"
+    }
+  ],
+  "hero": {
+    "heading": "Next-Generation Software & AI Solutions",
+    "subtitle": "We are a forward-thinking technology agency dedicated to building intelligent, high-performance web applications, enterprise software, and cutting-edge AI integrations that rapidly grow your business.",
+    "typingWords": [
+      "Modern Web Apps",
+      "Cloud Solutions",
+      "Custom Enterprise Software",
+      "API Integrations",
+      "AI Agents & Solutions"
+    ],
+    "buttons": [
+      {
+        "label": "Let's Talk",
+        "link": "#contact",
+        "class": "btn-primary-custom",
+        "icon": "bi-chat-dots"
+      },
+      {
+        "label": "Our Services",
+        "link": "#services",
+        "class": "btn-secondary-custom",
+        "icon": "bi-gear"
+      }
+    ],
+    "heroImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
+    "floatingCards": [
+      {
+        "title": "AI-Powered",
+        "desc": "Smart LLM Integrations",
+        "icon": "bi-robot",
+        "delay": 200
+      },
+      {
+        "title": "Modern Tech",
+        "desc": "Latest Web Frameworks",
+        "icon": "bi-lightning-charge",
+        "delay": 400
+      }
+    ]
+  },
+  "about": {
+    "title": "Who We Are",
+    "subtitle": "Pioneering the future of intelligent software engineering.",
+    "story": "VinnerTECH is a modern software development company built by passionate engineers who understand that the future of business is driven by Artificial Intelligence. We don't just write code; we build smart, autonomous, and highly scalable solutions tailored to your specific needs. From custom web platforms to deep AI and LLM integrations, we bring unparalleled technical expertise and a massive drive to deliver exceptional value to our clients.",
+    "mission": {
+      "title": "Our Mission",
+      "text": "To provide high-quality, AI-driven, and incredibly reliable software solutions that give businesses a massive competitive advantage in the modern digital landscape."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "To grow into a leading, globally recognized technology partner by consistently exceeding our clients' expectations."
+    },
+    "values": [
+      "Transparency",
+      "Hard Work",
+      "Quality First",
+      "Continuous Learning",
+      "Client Partnership"
+    ],
+    "founder": {
+      "name": "Vishal Khachane",
+      "role": "Founder & Fullstack Developer",
+      "experience": "7+ years",
+      "expertise": ".NET technologies, React, Cloud & Fullstack Architecture",
+      "description": "Vishal is a seasoned Fullstack Software Developer with over 7 years of deep industry experience, specializing in .NET technologies and building highly scalable, modern web applications. He founded VinnerTECH to deliver robust, AI-ready software solutions to businesses globally."
+    },
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80"
+  },
+  "services": {
+    "title": "What We Offer",
+    "subtitle": "Clear, reliable, and powerful technical solutions.",
+    "items": [
+      {
+        "title": "Custom Web Development",
+        "icon": "bi-window",
+        "description": "We build fast, responsive, and beautiful websites and web applications tailored exactly to your business requirements."
+      },
+      {
+        "title": "Enterprise Solutions",
+        "icon": "bi-building",
+        "description": "Scalable software to help you manage your internal operations, from inventory to human resources."
+      },
+      {
+        "title": "Cloud & Hosting",
+        "icon": "bi-cloud-arrow-up",
+        "description": "We set up and manage your applications on secure cloud platforms like Microsoft Azure to ensure they run smoothly 24/7."
+      },
+      {
+        "title": "API Development",
+        "icon": "bi-plug",
+        "description": "Connecting different software systems together seamlessly so they can share data securely and efficiently."
+      },
+      {
+        "title": "Legacy Modernization",
+        "icon": "bi-arrow-repeat",
+        "description": "We can help you upgrade your old software to modern platforms like .NET 8, making it faster and more secure."
+      },
+      {
+        "title": "Technical Support",
+        "icon": "bi-headset",
+        "description": "Ongoing maintenance and support to ensure your application stays updated, secure, and bug-free."
+      },
+      {
+        "title": "AI Integrations & Agents",
+        "icon": "bi-robot",
+        "description": "We build cutting-edge AI solutions, autonomous AI agents, and integrate advanced LLMs into your existing software."
+      }
+    ]
+  },
+  "migration": {
+    "title": "Ready for the Future",
+    "subtitle": "Modern tools for modern problems.",
+    "description": "We use the latest tools in the industry to ensure the software we build for you will last for years to come. We don't cut corners; we build with quality in mind from day one.",
+    "from": [
+      "Outdated Security",
+      "Slow Performance",
+      "Hard to Maintain Code",
+      "Poor Mobile Experience"
+    ],
+    "to": [
+      "Top-Tier Security",
+      "Lightning Fast Speeds",
+      "Clean, Readable Code",
+      "Perfect on All Devices"
+    ],
+    "benefits": [
+      "Peace of mind",
+      "Better user experience for your customers",
+      "Lower long-term maintenance costs"
+    ]
+  },
+  "industries": {
+    "title": "Sectors We Support",
+    "subtitle": "We are ready to tackle challenges across various industries.",
+    "items": [
+      {
+        "name": "Startups",
+        "icon": "bi-rocket-takeoff",
+        "desc": "Building MVPs fast"
+      },
+      {
+        "name": "Retail & E-commerce",
+        "icon": "bi-cart4",
+        "desc": "Online stores and inventory"
+      },
+      {
+        "name": "Healthcare",
+        "icon": "bi-heart-pulse",
+        "desc": "Secure patient portals"
+      },
+      {
+        "name": "Education",
+        "icon": "bi-book",
+        "desc": "Learning management tools"
+      },
+      {
+        "name": "Real Estate",
+        "icon": "bi-houses",
+        "desc": "Property listings"
+      },
+      {
+        "name": "Corporate",
+        "icon": "bi-briefcase",
+        "desc": "Internal business tools"
+      },
+      {
+        "name": "AI & Innovation",
+        "icon": "bi-cpu",
+        "desc": "LLMs & AI Automation"
+      }
+    ]
+  },
+  "technologies": {
+    "title": "Our Technical Toolkit",
+    "subtitle": "We master the best technologies to build your product.",
+    "categories": [
+      {
+        "name": "Backend (.NET)",
+        "icon": "bi-server",
+        "skills": [
+          ".NET 8 & 9",
+          "C# 12",
+          "ASP.NET Core",
+          "Web API",
+          "Microservices",
+          "Entity Framework",
+          "SignalR"
+        ]
+      },
+      {
+        "name": "Frontend",
+        "icon": "bi-browser-edge",
+        "skills": [
+          "Angular",
+          "React",
+          "Blazor",
+          "Vue.js",
+          "HTML5",
+          "CSS3 / Tailwind",
+          "TypeScript"
+        ]
+      },
+      {
+        "name": "Database",
+        "icon": "bi-database",
+        "skills": [
+          "SQL Server",
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "Redis"
+        ]
+      },
+      {
+        "name": "Cloud Deployment",
+        "icon": "bi-cloud-check",
+        "skills": [
+          "Microsoft Azure",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "GitHub Actions",
+          "Azure DevOps"
+        ]
+      },
+      {
+        "name": "Artificial Intelligence",
+        "icon": "bi-robot",
+        "skills": [
+          "OpenAI / ChatGPT",
+          "Anthropic Claude",
+          "AI Agents",
+          "RAG Systems",
+          "LangChain",
+          "Vector Databases"
+        ]
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "title": "Why Work With Us?",
+    "subtitle": "We are hungry for success and fully dedicated to your project.",
+    "items": [
+      {
+        "title": "Highly Dedicated Team",
+        "description": "Because we are growing, every single client is our top priority. We give you 100% of our attention.",
+        "icon": "bi-star"
+      },
+      {
+        "title": "Clear Communication",
+        "description": "We speak in plain language, not just tech jargon. You will always understand what we are building.",
+        "icon": "bi-chat-quote"
+      },
+      {
+        "title": "Affordable Quality",
+        "description": "As a startup, we offer highly competitive rates without ever compromising on the quality of our code.",
+        "icon": "bi-wallet2"
+      },
+      {
+        "title": "Modern Standards",
+        "description": "We only use the latest, most secure technology standards.",
+        "icon": "bi-shield-check"
+      }
+    ]
+  },
+  "developmentProcess": {
+    "title": "How We Work",
+    "subtitle": "A simple, transparent process from start to finish.",
+    "steps": [
+      {
+        "step": "01",
+        "name": "Discovery Call",
+        "desc": "We listen to your ideas, understand your goals, and figure out exactly what you need."
+      },
+      {
+        "step": "02",
+        "name": "Planning & Design",
+        "desc": "We create a clear roadmap and visual mockups so you know exactly what the app will look like."
+      },
+      {
+        "step": "03",
+        "name": "Active Development",
+        "desc": "We write clean, secure code and give you regular updates on our progress."
+      },
+      {
+        "step": "04",
+        "name": "Testing",
+        "desc": "We rigorously test the software to make sure everything works perfectly."
+      },
+      {
+        "step": "05",
+        "name": "Launch",
+        "desc": "We deploy your application to the live server and ensure a smooth rollout."
+      },
+      {
+        "step": "06",
+        "name": "Support",
+        "desc": "We stand by our work and provide ongoing support after launch."
+      }
+    ]
+  },
+  "portfolio": {
+    "projects": []
+  },
+  "caseStudies": {
+    "items": []
+  },
+  "clientLogos": {
+    "logos": []
+  },
+  "testimonials": {
+    "items": []
+  },
+  "engagementModels": {
+    "title": "How to Hire Us",
+    "subtitle": "Simple and flexible ways to work together.",
+    "models": [
+      {
+        "title": "Fixed Price Project",
+        "desc": "Perfect if you have a clear idea. We agree on a price and timeline upfront.",
+        "icon": "bi-cash",
+        "features": [
+          "Clear requirements",
+          "No hidden costs",
+          "Agreed deadlines"
+        ]
+      },
+      {
+        "title": "Hourly Rate",
+        "desc": "Best for ongoing work or projects where requirements might change over time.",
+        "icon": "bi-clock",
+        "features": [
+          "Ultimate flexibility",
+          "Pay only for time spent",
+          "Weekly reporting"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Common questions we hear from new clients.",
+    "items": [
+      {
+        "question": "I have an idea, but I don't know much about technology. Can you help?",
+        "answer": "Absolutely! We specialize in translating business ideas into technical solutions. We will guide you through every step of the process in plain, easy-to-understand language."
+      },
+      {
+        "question": "Will I own the source code?",
+        "answer": "Yes. Once the project is completed and paid for, you have full ownership of the source code and all intellectual property."
+      },
+      {
+        "question": "How do we communicate during the project?",
+        "answer": "We use email, video calls, and chat tools like Microsoft Teams or Slack to keep you updated. We typically provide weekly progress reports."
+      },
+      {
+        "question": "Can you sign an NDA?",
+        "answer": "Yes, we are happy to sign a Non-Disclosure Agreement (NDA) before we discuss your project to ensure your ideas are protected."
+      }
+    ]
+  },
+  "footer": {
+    "description": "VinnerTECH Solution - An innovative software development startup dedicated to building reliable and user-friendly digital products.",
+    "quickLinks": [
+      {
+        "label": "Home",
+        "link": "#home"
+      },
+      {
+        "label": "About Us",
+        "link": "#about"
+      },
+      {
+        "label": "Services",
+        "link": "#services"
+      },
+      {
+        "label": "Contact",
+        "link": "#contact"
+      },
+      {
+        "label": "Privacy Policy",
+        "link": "#privacy-policy"
+      },
+      {
+        "label": "Terms of Use",
+        "link": "#terms"
+      },
+      {
+        "label": "Cookies Policy",
+        "link": "#cookies"
+      }
+    ],
+    "contactInfo": "Let's build something amazing together.",
+    "copyright": "© 2026 VinnerTECH Solution. All Rights Reserved."
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": [
+        {
+          "heading": "Overview",
+          "content": "This Privacy Policy describes how VinnerTECH Solution collects, uses, and shares your personal data when you visit our website or use our services."
+        },
+        {
+          "heading": "Information We Collect",
+          "content": "We collect information you provide directly to us (like contact forms) and technical data automatically collected when you visit our site."
+        },
+        {
+          "heading": "How We Use Your Data",
+          "content": "We use your data to provide, maintain, and improve our services, communicate with you, and comply with legal obligations."
+        },
+        {
+          "heading": "Legal Basis for Processing (GDPR)",
+          "content": "We process your personal data based on consent, performance of a contract, and legitimate business interests."
+        },
+        {
+          "heading": "Data Sharing",
+          "content": "We do not sell your personal data. We only share it with trusted third-party service providers who assist us in operating our website and conducting our business."
+        },
+        {
+          "heading": "International Transfers",
+          "content": "Your data may be transferred to and processed in countries outside of your residence, protected by appropriate safeguards."
+        },
+        {
+          "heading": "Data Retention",
+          "content": "We retain personal data only for as long as necessary to fulfill the purposes for which it was collected."
+        },
+        {
+          "heading": "Your Rights",
+          "content": "You have the right to access, correct, delete, or restrict the processing of your personal data."
+        },
+        {
+          "heading": "Security",
+          "content": "We implement reasonable security measures to protect your personal information from unauthorized access."
+        },
+        {
+          "heading": "Contact",
+          "content": "If you have any questions about this Privacy Policy, please contact us."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "sections": [
+        {
+          "heading": "Acceptance of Terms",
+          "content": "By accessing or using our website, you agree to be bound by these Terms of Use."
+        },
+        {
+          "heading": "Permitted Use",
+          "content": "You agree to use our website only for lawful purposes and in a way that does not infringe the rights of others."
+        },
+        {
+          "heading": "Intellectual Property",
+          "content": "All content on this website, including text, graphics, logos, and software, is the property of VinnerTECH Solution."
+        },
+        {
+          "heading": "Service Information",
+          "content": "We strive to ensure all information about our services is accurate, but we do not warrant that descriptions are error-free."
+        },
+        {
+          "heading": "Third-Party Links",
+          "content": "Our website may contain links to third-party websites. We are not responsible for their content or privacy practices."
+        },
+        {
+          "heading": "Disclaimer",
+          "content": "The website and services are provided 'as is' without warranties of any kind, either express or implied."
+        },
+        {
+          "heading": "Limitation of Liability",
+          "content": "VinnerTECH Solution shall not be liable for any indirect, incidental, or consequential damages arising from the use of our services."
+        },
+        {
+          "heading": "Governing Law",
+          "content": "These Terms shall be governed by and construed in accordance with the applicable laws of our jurisdiction."
+        },
+        {
+          "heading": "Contact",
+          "content": "For any questions regarding these Terms, please contact us."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookies Policy",
+      "sections": [
+        {
+          "heading": "Overview",
+          "content": "This Cookies Policy explains how VinnerTECH Solution uses cookies and similar technologies to recognize you when you visit our website."
+        },
+        {
+          "heading": "What Are Cookies",
+          "content": "Cookies are small data files that are placed on your computer or mobile device when you visit a website."
+        },
+        {
+          "heading": "Types of Cookies We Use",
+          "content": "We use strictly necessary cookies for website functionality, and may use performance/analytics cookies to understand user behavior."
+        },
+        {
+          "heading": "Analytics",
+          "content": "We may use third-party analytics tools that use cookies to collect standard internet log information and visitor behavior information."
+        },
+        {
+          "heading": "Managing Cookies",
+          "content": "You have the right to decide whether to accept or reject cookies. You can set your web browser controls to accept or refuse cookies."
+        },
+        {
+          "heading": "Contact",
+          "content": "If you have any questions about our use of cookies, please contact us."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading...</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%220%25%22><stop offset=%220%25%22 stop-color=%22%23E5A93D%22/><stop offset=%2250%25%22 stop-color=%22%23F25B54%22/><stop offset=%22100%25%22 stop-color=%22%23B22286%22/></linearGradient></defs><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230A1128%22/><g stroke=%22url(%23g)%22 stroke-width=%221.2%22 fill=%22none%22><polygon points=%2295,50 86,76 64,93 36,93 14,76 5,50 14,24 36,7 64,7 86,24%22 /><polygon points=%2274,58 65,70 50,75 35,70 26,58 26,42 35,30 50,25 65,30 74,42%22 /><polygon points=%2295,50 74,58 86,76 65,70 64,93 50,75 36,93 35,70 14,76 26,58 5,50 26,42 14,24 35,30 36,7 50,25 64,7 65,30 86,24 74,42%22 /></g><path d=%22M 32 30 L 42 30 L 50 62 L 58 30 L 68 30 L 55 80 L 45 80 Z%22 fill=%22url(%23g)%22 /><g fill=%22url(%23g)%22><circle cx=%2295%22 cy=%2250%22 r=%222.5%22/><circle cx=%2286%22 cy=%2276%22 r=%222.5%22/><circle cx=%2264%22 cy=%2293%22 r=%222.5%22/><circle cx=%2236%22 cy=%2293%22 r=%222.5%22/><circle cx=%2214%22 cy=%2276%22 r=%222.5%22/><circle cx=%225%22 cy=%2250%22 r=%222.5%22/><circle cx=%2214%22 cy=%2224%22 r=%222.5%22/><circle cx=%2236%22 cy=%227%22 r=%222.5%22/><circle cx=%2264%22 cy=%227%22 r=%222.5%22/><circle cx=%2286%22 cy=%2224%22 r=%222.5%22/><circle cx=%2274%22 cy=%2258%22 r=%222.5%22/><circle cx=%2265%22 cy=%2270%22 r=%222.5%22/><circle cx=%2250%22 cy=%2275%22 r=%222.5%22/><circle cx=%2235%22 cy=%2270%22 r=%222.5%22/><circle cx=%2226%22 cy=%2258%22 r=%222.5%22/><circle cx=%2226%22 cy=%2242%22 r=%222.5%22/><circle cx=%2235%22 cy=%2230%22 r=%222.5%22/><circle cx=%2250%22 cy=%2225%22 r=%222.5%22/><circle cx=%2265%22 cy=%2230%22 r=%222.5%22/><circle cx=%2274%22 cy=%2242%22 r=%222.5%22/></g></svg>">
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+        :root {
+            /* Dynamic variables will be injected here via JS from JSON */
+            --primary: #0057FF;
+            --secondary: #00C2FF;
+            --accent: #6C63FF;
+            --dark: #101828;
+            --bg-light: #F8FAFC;
+            --text-dark: #334155;
+            --text-light: #94A3B8;
+            --white: #FFFFFF;
+            --glass-bg: rgba(255, 255, 255, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease-in-out;
+        }
+
+        /* Dark Mode Variables */
+        body.dark-mode {
+            --bg-light: #0F172A;
+            --white: #1E293B;
+            --text-dark: #F8FAFC;
+            --text-light: #CBD5E1;
+            --glass-bg: rgba(30, 41, 59, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.05);
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Global Styles */
+        html, body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            width: 100%;
+            max-width: 100vw;
+            transition: background-color 0.4s ease, color 0.4s ease;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--accent);
+        }
+
+        /* Utilities */
+        .text-gradient {
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .bg-gradient-custom {
+            background: linear-gradient(135deg, var(--dark), #000000);
+            color: white;
+            position: relative;
+        }
+
+        /* Loading Screen */
+        #loader {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--bg-light);
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.5s ease;
+        }
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid var(--text-light);
+            border-top: 5px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        /* Premium Glass Cards */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(135deg, rgba(0, 87, 255, 0.05), rgba(108, 99, 255, 0.1));
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 15px 30px -5px rgba(0, 87, 255, 0.15), 0 0 15px rgba(108, 99, 255, 0.1);
+            border-color: rgba(0, 87, 255, 0.3);
+        }
+        .glass-card:hover::before {
+            opacity: 1;
+        }
+
+        /* Navbar */
+        .navbar {
+            padding: 1rem 0;
+            transition: var(--transition);
+            background: transparent;
+        }
+        .navbar.scrolled {
+            padding: 0.5rem 0;
+            box-shadow: var(--shadow-sm);
+        }
+        .navbar.scrolled::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            z-index: -1;
+        }
+        .navbar-brand {
+            color: var(--primary) !important;
+            text-decoration: none;
+        }
+        .logo-mark {
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            transition: var(--transition);
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15));
+        }
+        .navbar-brand:hover .logo-mark {
+            transform: scale(1.1) rotate(-5deg);
+        }
+        .logo-text-full {
+            font-size: clamp(1.2rem, 5vw, 1.8rem);
+            letter-spacing: -0.5px;
+            background: linear-gradient(90deg, #00E5FF, #D500F9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+        .logo-text-full .fw-bolder {
+            font-weight: 900;
+        }
+        .logo-text-full .fw-light {
+            font-weight: 300;
+        }
+        .nav-link {
+            color: var(--text-dark) !important;
+            font-weight: 500;
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0; height: 2px;
+            bottom: 0; left: 0;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding-top: 120px;
+            padding-bottom: 60px;
+            overflow: hidden;
+        }
+        .hero-blob {
+            position: absolute;
+            width: 500px; height: 500px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.2;
+            z-index: -1;
+            animation: floatBlob 10s infinite alternate;
+        }
+        .hero-blob.top-right { top: -100px; right: -100px; }
+        .hero-blob.bottom-left { bottom: -100px; left: -100px; background: linear-gradient(135deg, var(--accent), var(--primary)); }
+        
+        @keyframes floatBlob {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(30px, 50px) scale(1.1); }
+        }
+
+        .typing-container {
+            height: 40px;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 2rem;
+        }
+
+        /* Modern Marquee / Ticker */
+        .scrolling-ticker {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+            color: var(--text-dark);
+            padding: 20px 0;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            white-space: nowrap;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+            z-index: 10;
+        }
+        .ticker-content {
+            display: flex;
+            animation: scrollTicker 30s linear infinite;
+        }
+        .ticker-content:hover {
+            animation-play-state: paused;
+        }
+        .ticker-item {
+            font-weight: 700;
+            font-size: 1.05rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+        }
+        .ticker-item i {
+            margin-right: 15px;
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+        @keyframes scrollTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Buttons */
+        .btn-custom {
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        .btn-primary-custom {
+            background: var(--primary);
+            color: white;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 87, 255, 0.4);
+        }
+        .btn-primary-custom:hover {
+            background: var(--accent);
+            transform: translateY(-2px);
+            color: white;
+            box-shadow: 0 6px 20px rgba(108, 99, 255, 0.5);
+        }
+        .btn-secondary-custom {
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        .btn-secondary-custom:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 87, 255, 0.3);
+        }
+
+        /* Sections */
+        section { padding: 60px 0; }
+        .section-title {
+            font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+        .section-subtitle {
+            color: var(--text-light);
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Floating Cards */
+        .floating-card {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Portfolio Filter */
+        .portfolio-filter {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            background: var(--white);
+            border: 1px solid var(--glass-border);
+            color: var(--text-dark);
+            padding: 8px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        /* Portfolio Items */
+        .portfolio-img {
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+            border-radius: 12px 12px 0 0;
+        }
+        .portfolio-card {
+            height: 100%;
+        }
+
+        /* Services Icon */
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            background: rgba(0, 87, 255, 0.1);
+            width: 80px; height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .glass-card:hover .service-icon {
+            background: var(--primary);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        /* Timeline (Process) */
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0; top: 0;
+            width: 2px; height: 100%;
+            background: var(--glass-border);
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -36px; top: 5px;
+            width: 14px; height: 14px;
+            border-radius: 50%;
+            background: var(--primary);
+            box-shadow: 0 0 0 4px rgba(0, 87, 255, 0.2);
+        }
+
+        /* Client Logos */
+        .logo-slider {
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+        .logo-track {
+            display: inline-block;
+            animation: scrollLogos 20s linear infinite;
+        }
+        .logo-track img {
+            height: 40px;
+            margin: 0 40px;
+            filter: grayscale(100%) opacity(0.6);
+            transition: var(--transition);
+        }
+        .logo-track img:hover {
+            filter: grayscale(0%) opacity(1);
+        }
+        @keyframes scrollLogos {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark);
+            color: rgba(255, 255, 255, 0.7);
+            padding-top: 80px;
+        }
+        .footer-title {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .footer a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: var(--transition);
+        }
+        .footer a:hover {
+            color: var(--primary);
+        }
+
+        /* Scroll Progress */
+        .scroll-progress {
+            position: fixed;
+            top: 0; left: 0;
+            height: 4px;
+            background: var(--primary);
+            width: 0%;
+            z-index: 9999;
+            transition: width 0.1s;
+        }
+
+        /* Back to top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px; right: 30px;
+            width: 50px; height: 50px;
+            background: var(--primary);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+            z-index: 1000;
+        }
+        .back-to-top.show {
+            opacity: 1; visibility: visible;
+        }
+        .back-to-top:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* Dark Mode Toggle */
+        .theme-toggle {
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            margin-left: 15px;
+        }
+        
+        .stat-card { text-align: center; }
+        .stat-number { font-size: 3rem; font-weight: 800; color: var(--primary); margin-bottom: 10px; }
+
+        @media (max-width: 991.98px) {
+            #offcanvasNavbar {
+                width: 65% !important;
+                max-width: 300px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner mb-3"></div>
+        <h4 class="text-primary fw-bold" id="loader-text">VinnerTECH</h4>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Main Content Wrapper -->
+    <div id="app" style="display: none;">
+        
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+            <div class="container">
+                    <a class="navbar-brand d-flex align-items-center fw-bold" href="#">
+                        <div class="logo-mark" style="filter: drop-shadow(0 4px 12px rgba(16, 24, 40, 0.2));">
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+                            <defs>
+                              <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#E5A93D"/>
+                                <stop offset="50%" stop-color="#F25B54"/>
+                                <stop offset="100%" stop-color="#B22286"/>
+                              </linearGradient>
+                            </defs>
+                            <rect width="100" height="100" rx="22" fill="#0A1128"/>
+                            <g stroke="url(#g)" stroke-width="1.2" fill="none">
+                              <polygon points="95,50 86,76 64,93 36,93 14,76 5,50 14,24 36,7 64,7 86,24" />
+                              <polygon points="74,58 65,70 50,75 35,70 26,58 26,42 35,30 50,25 65,30 74,42" />
+                              <polygon points="95,50 74,58 86,76 65,70 64,93 50,75 36,93 35,70 14,76 26,58 5,50 26,42 14,24 35,30 36,7 50,25 64,7 65,30 86,24 74,42" />
+                            </g>
+                            <path d="M 32 30 L 42 30 L 50 62 L 58 30 L 68 30 L 55 80 L 45 80 Z" fill="url(#g)" />
+                            <g fill="url(#g)">
+                              <circle cx="95" cy="50" r="2.5"/><circle cx="86" cy="76" r="2.5"/><circle cx="64" cy="93" r="2.5"/><circle cx="36" cy="93" r="2.5"/><circle cx="14" cy="76" r="2.5"/><circle cx="5" cy="50" r="2.5"/><circle cx="14" cy="24" r="2.5"/><circle cx="36" cy="7" r="2.5"/><circle cx="64" cy="7" r="2.5"/><circle cx="86" cy="24" r="2.5"/>
+                              <circle cx="74" cy="58" r="2.5"/><circle cx="65" cy="70" r="2.5"/><circle cx="50" cy="75" r="2.5"/><circle cx="35" cy="70" r="2.5"/><circle cx="26" cy="58" r="2.5"/><circle cx="26" cy="42" r="2.5"/><circle cx="35" cy="30" r="2.5"/><circle cx="50" cy="25" r="2.5"/><circle cx="65" cy="30" r="2.5"/><circle cx="74" cy="42" r="2.5"/>
+                            </g>
+                          </svg>
+                        </div>
+                        <span class="logo-text-full"><span class="fw-bolder">Vinner</span><span class="fw-light">TECH</span></span>
+                    </a>
+                <button class="navbar-toggler border-0 shadow-none p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+                    <i class="bi bi-list fs-1 text-primary"></i>
+                </button>
+                <div class="offcanvas offcanvas-start" style="background-color: var(--bg-light);" tabindex="-1" id="offcanvasNavbar">
+                    <div class="offcanvas-header border-bottom">
+                        <a class="navbar-brand d-flex align-items-center" href="#">
+                            <div class="logo-mark" style="filter: drop-shadow(0 4px 12px rgba(16, 24, 40, 0.2));">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+                                  <rect width="100" height="100" rx="22" fill="#0A1128"/>
+                                  <g stroke="url(#g)" stroke-width="1.2" fill="none">
+                                    <polygon points="95,50 86,76 64,93 36,93 14,76 5,50 14,24 36,7 64,7 86,24" />
+                                    <polygon points="74,58 65,70 50,75 35,70 26,58 26,42 35,30 50,25 65,30 74,42" />
+                                    <polygon points="95,50 74,58 86,76 65,70 64,93 50,75 36,93 35,70 14,76 26,58 5,50 26,42 14,24 35,30 36,7 50,25 64,7 65,30 86,24 74,42" />
+                                  </g>
+                                  <path d="M 32 30 L 42 30 L 50 62 L 58 30 L 68 30 L 55 80 L 45 80 Z" fill="url(#g)" />
+                                  <g fill="url(#g)">
+                                    <circle cx="95" cy="50" r="2.5"/><circle cx="86" cy="76" r="2.5"/><circle cx="64" cy="93" r="2.5"/><circle cx="36" cy="93" r="2.5"/><circle cx="14" cy="76" r="2.5"/><circle cx="5" cy="50" r="2.5"/><circle cx="14" cy="24" r="2.5"/><circle cx="36" cy="7" r="2.5"/><circle cx="64" cy="7" r="2.5"/><circle cx="86" cy="24" r="2.5"/>
+                                    <circle cx="74" cy="58" r="2.5"/><circle cx="65" cy="70" r="2.5"/><circle cx="50" cy="75" r="2.5"/><circle cx="35" cy="70" r="2.5"/><circle cx="26" cy="58" r="2.5"/><circle cx="26" cy="42" r="2.5"/><circle cx="35" cy="30" r="2.5"/><circle cx="50" cy="25" r="2.5"/><circle cx="65" cy="30" r="2.5"/><circle cx="74" cy="42" r="2.5"/>
+                                  </g>
+                                </svg>
+                            </div>
+                            <span class="logo-text-full"><span class="fw-bolder">Vinner</span><span class="fw-light">TECH</span></span>
+                        </a>
+                        <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav mx-auto" id="nav-links">
+                            <!-- Links rendered by JS -->
+                        </ul>
+                        <div class="d-flex align-items-center mt-4 mt-lg-0">
+                            <a href="#contact" class="btn btn-primary-custom btn-sm w-100 text-center">Get Quote</a>
+                            <div class="theme-toggle ms-3" id="themeToggle">
+                                <i class="bi bi-moon-fill" id="themeIcon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-blob top-right"></div>
+            <div class="hero-blob bottom-left"></div>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <h1 class="fw-bold mb-3 text-gradient" style="font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2;" id="hero-heading"></h1>
+                        <div class="typing-container" id="hero-typing" style="font-size: 1.25rem; height: 35px;"></div>
+                        <p class="lead mb-4 fw-medium" id="hero-subtitle" style="color: var(--text-dark); font-size: 1.1rem;"></p>
+                        <div class="d-flex flex-wrap gap-3 mb-5" id="hero-buttons">
+                            <!-- Buttons rendered by JS -->
+                        </div>
+                        <div class="row" id="hero-stats">
+                            <!-- Stats rendered by JS -->
+                        </div>
+                    </div>
+                    <div class="col-lg-6 position-relative mt-5 mt-lg-0" data-aos="fade-left">
+                        <img id="hero-image" src="" alt="Hero Image" class="img-fluid rounded-4 shadow-lg">
+                        <div id="hero-floating-cards">
+                            <!-- Floating cards rendered by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee / Ticker Section -->
+        <div class="scrolling-ticker main-section">
+            <div class="ticker-content">
+                <!-- Group 1 -->
+                <div class="ticker-item"><i class="bi bi-star-fill"></i> VinnerTECH</div>
+                <div class="ticker-item"><i class="bi bi-lightning-charge-fill"></i> Delivering Excellence in Software</div>
+                <div class="ticker-item"><i class="bi bi-shield-check"></i> Secure & Scalable Solutions</div>
+                <div class="ticker-item"><i class="bi bi-cpu-fill"></i> Innovative AI Integrations</div>
+                <div class="ticker-item"><i class="bi bi-code-slash"></i> End-to-End Development</div>
+                <div class="ticker-item"><i class="bi bi-rocket-takeoff-fill"></i> Modernizing Legacy Systems</div>
+                <!-- Group 2 (Duplicate for infinite scroll illusion) -->
+                <div class="ticker-item"><i class="bi bi-star-fill"></i> VinnerTECH</div>
+                <div class="ticker-item"><i class="bi bi-lightning-charge-fill"></i> Delivering Excellence in Software</div>
+                <div class="ticker-item"><i class="bi bi-shield-check"></i> Secure & Scalable Solutions</div>
+                <div class="ticker-item"><i class="bi bi-cpu-fill"></i> Innovative AI Integrations</div>
+                <div class="ticker-item"><i class="bi bi-code-slash"></i> End-to-End Development</div>
+                <div class="ticker-item"><i class="bi bi-rocket-takeoff-fill"></i> Modernizing Legacy Systems</div>
+            </div>
+        </div>
+
+        <!-- About Section (Home Teaser) -->
+        <section id="about" class="main-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                        <img id="about-image" src="" alt="About Us" class="img-fluid rounded-4 shadow">
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <h6 class="text-primary fw-bold text-uppercase">About Us</h6>
+                        <h2 class="section-title" id="about-title"></h2>
+                        <p class="lead" id="about-subtitle"></p>
+                        <p id="about-story" class="mb-4 text-muted"></p>
+                        
+                        <a href="#about-details" class="btn btn-primary-custom mt-2"><i class="bi bi-arrow-right me-2"></i>Read More About Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" style="background: var(--white);">
+            <div class="container text-center">
+                <h6 class="text-primary fw-bold text-uppercase">What We Do</h6>
+                <h2 class="section-title" id="services-title"></h2>
+                <p class="section-subtitle" id="services-subtitle"></p>
+                
+                <div class="row g-4 text-start" id="services-container">
+                    <!-- Rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Modernization Section -->
+        <section id="modernization" class="bg-gradient-custom text-white">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <h6 class="fw-bold text-uppercase text-white">Specialization</h6>
+                        <h2 class="section-title text-white" id="migration-title"></h2>
+                        <p class="lead text-white" id="migration-subtitle"></p>
+                        <p class="text-white" id="migration-description"></p>
+                        
+                        <div class="mt-4">
+                            <h5 class="fw-bold mb-3 text-white">Key Benefits:</h5>
+                            <ul class="list-unstyled text-white" id="migration-benefits">
+                                <!-- Rendered by JS -->
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mt-5 mt-lg-0" data-aos="fade-left">
+                        <div class="glass-card p-4" style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
+                            <div class="row text-center">
+                                <div class="col-5">
+                                    <h5 class="fw-bold text-white mb-3">From Legacy</h5>
+                                    <ul class="list-unstyled text-start small text-white" id="migration-from">
+                                        <!-- Rendered by JS -->
+                                    </ul>
+                                </div>
+                                <div class="col-2 d-flex align-items-center justify-content-center">
+                                    <i class="bi bi-arrow-right-circle text-white" style="font-size: 2rem;"></i>
+                                </div>
+                                <div class="col-5">
+                                    <h5 class="fw-bold text-white mb-3">To Modern</h5>
+                                    <ul class="list-unstyled text-start small text-white" id="migration-to">
+                                        <!-- Rendered by JS -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industries & Technologies -->
+        <section id="industries">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title" id="industries-title"></h2>
+                    <p class="section-subtitle" id="industries-subtitle"></p>
+                </div>
+                <div class="row g-4 text-center" id="industries-container">
+                    <!-- Rendered by JS -->
+                </div>
+
+                <div class="text-center mt-5 pt-5 mb-5">
+                    <h2 class="section-title" id="tech-title"></h2>
+                    <p class="section-subtitle" id="tech-subtitle"></p>
+                </div>
+                <div class="row g-4" id="tech-container">
+                    <!-- Rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us & Process -->
+        <section id="why-choose-us" style="background: var(--white);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <h6 class="text-primary fw-bold text-uppercase">Why Us</h6>
+                        <h2 class="section-title" id="wcu-title"></h2>
+                        <p class="mb-4 text-muted" id="wcu-subtitle"></p>
+                        <div class="row g-3" id="wcu-container">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </div>
+                    <div class="col-lg-6 ps-lg-5">
+                        <h6 class="text-primary fw-bold text-uppercase">Process</h6>
+                        <h2 class="section-title" id="process-title"></h2>
+                        <div class="timeline mt-4" id="process-container">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Portfolio Section -->
+        <section id="portfolio">
+            <div class="container text-center">
+                <h6 class="text-primary fw-bold text-uppercase">Our Work</h6>
+                <h2 class="section-title" id="portfolio-title"></h2>
+                <p class="section-subtitle" id="portfolio-subtitle"></p>
+                
+                <div class="portfolio-filter" id="portfolio-filters">
+                    <!-- Rendered by JS -->
+                </div>
+
+                <div class="row g-4 text-start" id="portfolio-container">
+                    <!-- Rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" style="background: var(--white);">
+            <div class="container text-center">
+                <h6 class="text-primary fw-bold text-uppercase">Testimonials</h6>
+                <h2 class="section-title" id="test-title"></h2>
+                <p class="section-subtitle" id="test-subtitle"></p>
+                
+                <!-- Bootstrap Carousel -->
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner p-4" id="testimonial-container">
+                        <!-- Rendered by JS -->
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" style="filter: invert(1);">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" style="filter: invert(1);">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Logos -->
+        <section id="clients" style="padding: 40px 0; border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+            <div class="container text-center mb-3">
+                <h6 class="fw-bold text-muted text-uppercase" id="clients-title"></h6>
+            </div>
+            <div class="logo-slider">
+                <div class="logo-track" id="logos-container">
+                    <!-- Rendered by JS (double for infinite scroll effect) -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SPA Views -->
+        <section id="about-details" class="spa-view" style="background: var(--bg-light); display: none; padding-top: 120px;">
+            <div class="container pb-5">
+                <div class="glass-card p-4 p-md-5 mx-auto shadow-sm" style="max-width: 900px; border-top: 4px solid var(--primary);">
+                    <div class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom">
+                        <h2 class="fw-bold mb-0 text-primary">About VinnerTECH</h2>
+                        <a href="#home" class="btn btn-outline-secondary btn-sm"><i class="bi bi-house me-2"></i>Back to Home</a>
+                    </div>
+                    
+                    <!-- Founder First -->
+                    <h5 class="fw-bold mb-3"><i class="bi bi-person-workspace text-primary me-2"></i>Meet the Founder</h5>
+                    <div id="founder-profile" class="glass-card p-4 mb-5 border-start border-4 border-primary bg-white shadow-sm">
+                        <!-- Rendered by JS -->
+                    </div>
+
+                    <h5 class="fw-bold mb-3"><i class="bi bi-building text-primary me-2"></i>Our Story</h5>
+                    <p id="about-story-detailed" class="text-muted mb-5"></p>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="glass-card p-4 h-100 bg-white shadow-sm">
+                                <h5 id="mission-title" class="fw-bold"><i class="bi bi-bullseye text-primary me-2"></i>Mission</h5>
+                                <p id="mission-text" class="text-muted small mb-0"></p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="glass-card p-4 h-100 bg-white shadow-sm">
+                                <h5 id="vision-title" class="fw-bold"><i class="bi bi-eye text-primary me-2"></i>Vision</h5>
+                                <p id="vision-text" class="text-muted small mb-0"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="privacy-policy" class="spa-view" style="background: var(--bg-light); display: none; padding-top: 120px;">
+            <div class="container pb-5">
+                <div class="glass-card p-4 p-md-5 mx-auto shadow-sm" style="max-width: 900px; border-top: 4px solid var(--primary);">
+                    <div class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom">
+                        <h2 class="fw-bold mb-0" id="privacy-title"></h2>
+                        <a href="#home" class="btn btn-outline-secondary btn-sm"><i class="bi bi-house me-2"></i>Back to Home</a>
+                    </div>
+                    <div id="privacy-content"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="terms" class="spa-view" style="background: var(--bg-light); display: none; padding-top: 120px;">
+            <div class="container pb-5">
+                <div class="glass-card p-4 p-md-5 mx-auto shadow-sm" style="max-width: 900px; border-top: 4px solid var(--primary);">
+                    <div class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom">
+                        <h2 class="fw-bold mb-0" id="terms-title"></h2>
+                        <a href="#home" class="btn btn-outline-secondary btn-sm"><i class="bi bi-house me-2"></i>Back to Home</a>
+                    </div>
+                    <div id="terms-content"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cookies" class="spa-view" style="background: var(--bg-light); display: none; padding-top: 120px;">
+            <div class="container pb-5">
+                <div class="glass-card p-4 p-md-5 mx-auto shadow-sm" style="max-width: 900px; border-top: 4px solid var(--primary);">
+                    <div class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom">
+                        <h2 class="fw-bold mb-0" id="cookies-title"></h2>
+                        <a href="#home" class="btn btn-outline-secondary btn-sm"><i class="bi bi-house me-2"></i>Back to Home</a>
+                    </div>
+                    <div id="cookies-content"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ & Contact -->
+        <section id="contact">
+            <div class="container">
+                <div class="row">
+                    <!-- FAQ -->
+                    <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                        <h6 class="text-primary fw-bold text-uppercase">Support</h6>
+                        <h2 class="section-title" id="faq-title"></h2>
+                        <p class="mb-4 text-muted" id="faq-subtitle"></p>
+                        
+                        <div class="accordion" id="faqAccordion">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="col-lg-6 ps-lg-5" data-aos="fade-left">
+                        <h6 class="text-primary fw-bold text-uppercase">Get In Touch</h6>
+                        <h2 class="section-title">Contact Us</h2>
+                        <div class="glass-card p-4">
+                            <p class="mb-4 text-muted">Reach out to us directly through any of the channels below. We are always ready to discuss your next big project.</p>
+                            
+                            <div class="d-flex align-items-center mb-4">
+                                <i class="bi bi-envelope text-primary fs-2 me-4"></i>
+                                <div>
+                                    <h5 class="mb-1 fw-bold">Email Us</h5>
+                                    <p class="mb-0 text-muted fs-5" id="contact-email"></p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-center mb-4">
+                                <i class="bi bi-telephone text-primary fs-2 me-4"></i>
+                                <div>
+                                    <h5 class="mb-1 fw-bold">Call Us</h5>
+                                    <p class="mb-0 text-muted fs-5" id="contact-phone"></p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-whatsapp text-success fs-2 me-4"></i>
+                                <div>
+                                    <h5 class="mb-1 fw-bold">WhatsApp</h5>
+                                    <p class="mb-0 text-muted fs-5" id="contact-whatsapp"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container pb-4 border-bottom border-secondary">
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <h4 class="footer-title text-white d-flex align-items-center mb-4">
+                            <div class="logo-mark">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+                                  <rect width="100" height="100" rx="22" fill="#0A1128"/>
+                                  <g stroke="url(#g)" stroke-width="1.2" fill="none">
+                                    <polygon points="95,50 86,76 64,93 36,93 14,76 5,50 14,24 36,7 64,7 86,24" />
+                                    <polygon points="74,58 65,70 50,75 35,70 26,58 26,42 35,30 50,25 65,30 74,42" />
+                                    <polygon points="95,50 74,58 86,76 65,70 64,93 50,75 36,93 35,70 14,76 26,58 5,50 26,42 14,24 35,30 36,7 50,25 64,7 65,30 86,24 74,42" />
+                                  </g>
+                                  <path d="M 32 30 L 42 30 L 50 62 L 58 30 L 68 30 L 55 80 L 45 80 Z" fill="url(#g)" />
+                                  <g fill="url(#g)">
+                                    <circle cx="95" cy="50" r="2.5"/><circle cx="86" cy="76" r="2.5"/><circle cx="64" cy="93" r="2.5"/><circle cx="36" cy="93" r="2.5"/><circle cx="14" cy="76" r="2.5"/><circle cx="5" cy="50" r="2.5"/><circle cx="14" cy="24" r="2.5"/><circle cx="36" cy="7" r="2.5"/><circle cx="64" cy="7" r="2.5"/><circle cx="86" cy="24" r="2.5"/>
+                                    <circle cx="74" cy="58" r="2.5"/><circle cx="65" cy="70" r="2.5"/><circle cx="50" cy="75" r="2.5"/><circle cx="35" cy="70" r="2.5"/><circle cx="26" cy="58" r="2.5"/><circle cx="26" cy="42" r="2.5"/><circle cx="35" cy="30" r="2.5"/><circle cx="50" cy="25" r="2.5"/><circle cx="65" cy="30" r="2.5"/><circle cx="74" cy="42" r="2.5"/>
+                                  </g>
+                                </svg>
+                            </div>
+                            <span class="logo-text-full"><span class="fw-bolder">Vinner</span><span class="fw-light">TECH</span></span>
+                        </h4>
+                        <p id="footer-desc" class="small mb-4"></p>
+                        <div class="d-flex gap-3" id="footer-social">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </div>
+                    <div class="col-lg-2 offset-lg-1">
+                        <h5 class="footer-title text-white">Quick Links</h5>
+                        <ul class="list-unstyled" id="footer-links">
+                            <!-- Rendered by JS -->
+                        </ul>
+                    </div>
+                    <div class="col-lg-5">
+                        <h5 class="footer-title text-white">Contact Info</h5>
+                        <p class="small mb-2"><i class="bi bi-geo-alt me-2 text-primary"></i> <span id="footer-address"></span></p>
+                        <p class="small mb-2"><i class="bi bi-clock me-2 text-primary"></i> <span id="footer-hours"></span></p>
+                        <p class="small mt-4" id="footer-contact-cta"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="container text-center py-3">
+                <p class="small mb-0" id="footer-copyright"></p>
+            </div>
+        </footer>
+
+        <!-- Back to Top Button -->
+        <a href="#" class="back-to-top" id="backToTop"><i class="bi bi-arrow-up"></i></a>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        // Data State
+        let siteData = {};
+
+        // Fetch Data
+        async function fetchSiteData() {
+            try {
+                const response = await fetch('site-data.json');
+                if (!response.ok) throw new Error('Failed to load site data');
+                siteData = await response.json();
+                
+                initWebsite();
+            } catch (error) {
+                console.error('Error fetching data:', error);
+                document.getElementById('loader-text').innerText = 'Error loading data. Please refresh.';
+            }
+        }
+
+        // Initialize Website
+        function initWebsite() {
+            applyTheme();
+            applySEO();
+            
+            renderNavbar();
+            renderHero();
+            renderAbout();
+            renderServices();
+            renderMigration();
+            renderIndustries();
+            renderTechnologies();
+            renderWhyChooseUs();
+            renderProcess();
+            renderPortfolio();
+            renderTestimonials();
+            renderLogos();
+            renderFAQ();
+            renderContact();
+            renderLegal();
+            renderFooter();
+
+            // Hash Routing for SPA Feel
+            window.addEventListener('hashchange', handleRouting);
+            handleRouting();
+            // Hide Loader
+            setTimeout(() => {
+                document.getElementById('loader').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('loader').style.display = 'none';
+                    document.getElementById('app').style.display = 'block';
+                    AOS.init({ duration: 1000, once: true });
+                    initTyping();
+                    initCounters();
+                }, 500);
+            }, 500);
+        }
+
+        function handleRouting() {
+            const hash = window.location.hash;
+            const spaSections = ['#privacy-policy', '#terms', '#cookies', '#about-details'];
+            const mainSections = document.querySelectorAll('section:not(.spa-view)');
+            const ticker = document.querySelector('.scrolling-ticker');
+            
+            if (spaSections.includes(hash)) {
+                // Hide main sections
+                mainSections.forEach(sec => sec.style.display = 'none');
+                if(ticker) ticker.style.display = 'none';
+                
+                // Show specific SPA view, hide others
+                spaSections.forEach(sec => {
+                    const el = document.querySelector(sec);
+                    if(el) el.style.display = (sec === hash) ? 'block' : 'none';
+                });
+                
+                // Scroll to top instantly for a fresh page feel
+                window.scrollTo({ top: 0, behavior: 'instant' });
+            } else {
+                // Show main sections
+                mainSections.forEach(sec => {
+                    if(!sec.classList.contains('d-none')) {
+                         sec.style.display = 'block';
+                    }
+                });
+                if(ticker) ticker.style.display = 'flex';
+                
+                // Hide all SPA views
+                spaSections.forEach(sec => {
+                    const el = document.querySelector(sec);
+                    if(el) el.style.display = 'none';
+                });
+                
+                // If it's a specific hash like #services, scroll to it, else scroll to top
+                if (hash && hash !== '#home') {
+                    const el = document.querySelector(hash);
+                    if(el) {
+                        setTimeout(() => window.scrollTo({ top: el.offsetTop - 80, behavior: 'smooth' }), 50);
+                    }
+                } else {
+                    window.scrollTo({ top: 0, behavior: 'instant' });
+                }
+            }
+        }
+
+        // Apply Theme Colors
+        function applyTheme() {
+            const theme = siteData.theme;
+            const root = document.documentElement;
+            if(theme) {
+                if(theme.primaryColor) root.style.setProperty('--primary', theme.primaryColor);
+                if(theme.secondaryColor) root.style.setProperty('--secondary', theme.secondaryColor);
+                if(theme.accentColor) root.style.setProperty('--accent', theme.accentColor);
+            }
+            
+            // Dark Mode Logic
+            const toggle = document.getElementById('themeToggle');
+            const icon = document.getElementById('themeIcon');
+            const savedTheme = localStorage.getItem('theme');
+            
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark-mode');
+                icon.classList.replace('bi-moon-fill', 'bi-sun-fill');
+            }
+
+            toggle.addEventListener('click', () => {
+                document.body.classList.toggle('dark-mode');
+                if (document.body.classList.contains('dark-mode')) {
+                    localStorage.setItem('theme', 'dark');
+                    icon.classList.replace('bi-moon-fill', 'bi-sun-fill');
+                } else {
+                    localStorage.setItem('theme', 'light');
+                    icon.classList.replace('bi-sun-fill', 'bi-moon-fill');
+                }
+            });
+        }
+
+        // Apply SEO
+        function applySEO() {
+            const seo = siteData.seo;
+            if(seo) {
+                document.title = seo.title;
+                document.querySelector('meta[name="description"]').setAttribute('content', seo.description);
+                document.querySelector('meta[name="keywords"]').setAttribute('content', seo.keywords);
+            }
+        }
+
+        // Render Navbar
+        function renderNavbar() {
+            const navContainer = document.getElementById('nav-links');
+            siteData.navigation.forEach(nav => {
+                navContainer.innerHTML += `
+                    <li class="nav-item">
+                        <a class="nav-link" href="${nav.link}">${nav.label}</a>
+                    </li>
+                `;
+            });
+        }
+
+        // Render Hero
+        function renderHero() {
+            const hero = siteData.hero;
+            document.getElementById('hero-heading').innerHTML = hero.heading;
+            document.getElementById('hero-subtitle').innerText = hero.subtitle;
+            document.getElementById('hero-image').src = hero.heroImage;
+            
+            const btnContainer = document.getElementById('hero-buttons');
+            hero.buttons.forEach(btn => {
+                btnContainer.innerHTML += `<a href="${btn.link}" class="btn ${btn.class} btn-custom"><i class="${btn.icon} me-2"></i>${btn.label}</a>`;
+            });
+
+            const cardsContainer = document.getElementById('hero-floating-cards');
+            hero.floatingCards.forEach((card, i) => {
+                cardsContainer.innerHTML += `
+                    <div class="glass-card p-3 floating-card position-absolute shadow d-none d-lg-flex" style="top: ${i*40}%; ${i%2===0?'left: -50px;':'right: -50px;'} animation-delay: ${card.delay}ms; z-index: 10;">
+                        <div class="align-items-center gap-3 d-flex w-100">
+                            <i class="${card.icon} fs-2 text-primary"></i>
+                            <div>
+                                <h5 class="mb-0 fw-bold">${card.title}</h5>
+                                <small class="text-muted">${card.desc}</small>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Typing Effect
+        function initTyping() {
+            const words = siteData.hero.typingWords;
+            let i = 0, j = 0, isDeleting = false;
+            const target = document.getElementById('hero-typing');
+            
+            function type() {
+                const currentWord = words[i % words.length];
+                if(isDeleting) {
+                    target.innerText = currentWord.substring(0, j--);
+                } else {
+                    target.innerText = currentWord.substring(0, j++);
+                }
+                
+                let speed = isDeleting ? 50 : 100;
+                
+                if(!isDeleting && j === currentWord.length) {
+                    speed = 2000;
+                    isDeleting = true;
+                } else if(isDeleting && j === 0) {
+                    isDeleting = false;
+                    i++;
+                    speed = 500;
+                }
+                setTimeout(type, speed);
+            }
+            if(words && words.length > 0) type();
+        }
+
+        // Render About
+        function renderAbout() {
+            const about = siteData.about;
+            
+            // Teaser on home page
+            document.getElementById('about-image').src = about.image;
+            document.getElementById('about-title').innerText = about.title;
+            document.getElementById('about-subtitle').innerText = about.subtitle;
+            document.getElementById('about-story').innerText = about.story.substring(0, 150) + '...';
+            
+            // Full SPA Details View
+            document.getElementById('about-story-detailed').innerText = about.story;
+            document.getElementById('mission-title').innerHTML = `<i class="bi bi-bullseye text-primary me-2"></i>${about.mission.title}`;
+            document.getElementById('mission-text').innerText = about.mission.text;
+            
+            document.getElementById('vision-title').innerHTML = `<i class="bi bi-eye text-primary me-2"></i>${about.vision.title}`;
+            document.getElementById('vision-text').innerText = about.vision.text;
+
+            if (about.founder) {
+                document.getElementById('founder-profile').innerHTML = `
+                    <div class="d-flex flex-column flex-md-row gap-3 align-items-md-center">
+                        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 80px; height: 80px; font-size: 2rem; font-weight: bold;">
+                            ${about.founder.name.charAt(0)}
+                        </div>
+                        <div>
+                            <h4 class="fw-bold mb-1">${about.founder.name}</h4>
+                            <p class="text-primary fw-bold mb-2">${about.founder.role} <span class="badge bg-secondary ms-2">${about.founder.experience}</span></p>
+                            <p class="text-muted small mb-2">${about.founder.description}</p>
+                            <div class="small fw-bold text-dark mt-3"><i class="bi bi-tools text-primary me-2"></i>Expertise: <span class="text-muted fw-normal">${about.founder.expertise}</span></div>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        // Render Services
+        function renderServices() {
+            const s = siteData.services;
+            document.getElementById('services-title').innerText = s.title;
+            document.getElementById('services-subtitle').innerText = s.subtitle;
+            
+            const c = document.getElementById('services-container');
+            s.items.forEach((item, index) => {
+                const isAI = item.title.includes('AI');
+                const aiGlow = isAI ? 'style="border: 2px solid var(--accent); box-shadow: 0 0 20px rgba(139,92,246,0.4);"' : '';
+                const aiBadge = isAI ? '<span class="badge bg-danger rounded-pill px-3 py-2 position-absolute top-0 end-0 mt-3 me-3 shadow shadow-sm" style="font-size: 0.75rem;">HOT / NEW</span>' : '';
+                const aiIconStyle = isAI ? 'background: linear-gradient(135deg, var(--primary), var(--accent)); color: white;' : '';
+                
+                c.innerHTML += `
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="${index*50}">
+                        <div class="glass-card p-4 h-100 position-relative" ${aiGlow}>
+                            ${aiBadge}
+                            <i class="${item.icon} service-icon" style="${aiIconStyle}"></i>
+                            <h5 class="fw-bold mb-3">${item.title}</h5>
+                            <p class="text-muted small">${item.description}</p>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Render Migration
+        function renderMigration() {
+            const m = siteData.migration;
+            document.getElementById('migration-title').innerText = m.title;
+            document.getElementById('migration-subtitle').innerText = m.subtitle;
+            document.getElementById('migration-description').innerText = m.description;
+            
+            const benefits = document.getElementById('migration-benefits');
+            m.benefits.forEach(b => {
+                benefits.innerHTML += `<li class="mb-2 text-white"><i class="bi bi-check-circle-fill text-success me-2"></i><span>${b}</span></li>`;
+            });
+
+            const from = document.getElementById('migration-from');
+            m.from.forEach(f => {
+                from.innerHTML += `<li class="mb-2 text-white"><i class="bi bi-x-circle text-danger me-2"></i>${f}</li>`;
+            });
+            
+            const to = document.getElementById('migration-to');
+            m.to.forEach(t => {
+                to.innerHTML += `<li class="mb-2 text-white"><i class="bi bi-check-circle text-success me-2"></i>${t}</li>`;
+            });
+        }
+
+        // Render Industries
+        function renderIndustries() {
+            const ind = siteData.industries;
+            document.getElementById('industries-title').innerText = ind.title;
+            document.getElementById('industries-subtitle').innerText = ind.subtitle;
+            
+            const c = document.getElementById('industries-container');
+            ind.items.forEach((item, i) => {
+                c.innerHTML += `
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="${i*50}">
+                        <div class="glass-card p-4 h-100 text-center">
+                            <i class="${item.icon} text-primary fs-1 mb-2"></i>
+                            <h6 class="fw-bold mb-1">${item.name}</h6>
+                            <small class="text-muted" style="font-size: 0.75rem;">${item.desc}</small>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Render Technologies
+        function renderTechnologies() {
+            const tech = siteData.technologies;
+            document.getElementById('tech-title').innerText = tech.title;
+            document.getElementById('tech-subtitle').innerText = tech.subtitle;
+            
+            const c = document.getElementById('tech-container');
+            tech.categories.forEach((cat, i) => {
+                let badges = cat.skills.map(s => `<span class="badge bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 me-1 mb-2 px-2 py-1">${s}</span>`).join('');
+                c.innerHTML += `
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="${i*100}">
+                        <div class="glass-card p-4 h-100">
+                            <i class="${cat.icon} fs-2 text-primary mb-3"></i>
+                            <h5 class="fw-bold mb-3">${cat.name}</h5>
+                            <div>${badges}</div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Render Why Choose Us
+        function renderWhyChooseUs() {
+            const wcu = siteData.whyChooseUs;
+            document.getElementById('wcu-title').innerText = wcu.title;
+            document.getElementById('wcu-subtitle').innerText = wcu.subtitle;
+            
+            const c = document.getElementById('wcu-container');
+            wcu.items.forEach(item => {
+                c.innerHTML += `
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start gap-3 p-3 glass-card h-100">
+                            <i class="${item.icon} fs-3 text-primary"></i>
+                            <div>
+                                <h6 class="fw-bold mb-1">${item.title}</h6>
+                                <small class="text-muted">${item.description}</small>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Render Process
+        function renderProcess() {
+            const proc = siteData.developmentProcess;
+            document.getElementById('process-title').innerText = proc.title;
+            
+            const c = document.getElementById('process-container');
+            proc.steps.forEach((step, index) => {
+                c.innerHTML += `
+                    <div class="timeline-item glass-card p-3 mb-3 shadow-sm" data-aos="fade-left" data-aos-delay="${index * 100}" style="transition: transform 0.3s; cursor: default;" onmouseover="this.style.transform='translateX(10px)'" onmouseout="this.style.transform='translateX(0)'">
+                        <h6 class="fw-bold text-primary mb-1"><span class="badge bg-primary text-white me-2 rounded-pill">${step.step}</span> ${step.name}</h6>
+                        <p class="small text-muted mb-0 ms-4 ps-2">${step.desc}</p>
+                    </div>
+                `;
+            });
+        }
+
+
+
+        // Animated Counters
+        function initCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            const speed = 200;
+            
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const counter = entry.target;
+                        const target = +counter.getAttribute('data-target');
+                        
+                        const updateCount = () => {
+                            const count = +counter.innerText.replace(/[^0-9]/g, '');
+                            const inc = target / speed;
+                            const suffix = counter.getAttribute('data-suffix') || '';
+                            if (count < target) {
+                                counter.innerText = Math.ceil(count + inc);
+                                setTimeout(updateCount, 20);
+                            } else {
+                                counter.innerText = target + suffix;
+                            }
+                        };
+                        updateCount();
+                        observer.unobserve(counter);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            counters.forEach(counter => observer.observe(counter));
+        }
+
+        // Render Portfolio
+        function renderPortfolio() {
+            const p = siteData.portfolio;
+            if (!p || !p.projects || p.projects.length === 0) {
+                document.getElementById('portfolio').classList.add('d-none');
+                return;
+            }
+            document.getElementById('portfolio-title').innerText = p.title;
+            document.getElementById('portfolio-subtitle').innerText = p.subtitle;
+            
+            const filters = document.getElementById('portfolio-filters');
+            p.filters.forEach((f, i) => {
+                filters.innerHTML += `<button class="filter-btn ${i===0?'active':''}" data-filter="${f}">${f}</button>`;
+            });
+
+            const c = document.getElementById('portfolio-container');
+            p.projects.forEach((proj, i) => {
+                c.innerHTML += `
+                    <div class="col-md-6 col-lg-4 portfolio-item" data-category="${proj.category}" data-aos="fade-up" data-aos-delay="${i*100}">
+                        <div class="glass-card portfolio-card overflow-hidden">
+                            <img src="${proj.image}" class="portfolio-img" alt="${proj.title}">
+                            <div class="p-4">
+                                <span class="badge bg-primary mb-2">${proj.category}</span>
+                                <h5 class="fw-bold mb-2">${proj.title}</h5>
+                                <p class="text-muted small mb-3">${proj.desc}</p>
+                                <div class="small text-primary fw-bold mb-3"><i class="bi bi-stack me-2"></i>${proj.tech}</div>
+                                <div class="d-flex gap-2">
+                                    <a href="${proj.links.demo}" class="btn btn-sm btn-outline-primary w-100">Demo</a>
+                                    <a href="${proj.links.caseStudy}" class="btn btn-sm btn-primary w-100">Case Study</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            // Filter logic
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    e.target.classList.add('active');
+                    const filter = e.target.getAttribute('data-filter');
+                    
+                    document.querySelectorAll('.portfolio-item').forEach(item => {
+                        if (filter === 'All' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        }
+
+        // Render Testimonials
+        function renderTestimonials() {
+            const t = siteData.testimonials;
+            if (!t || !t.items || t.items.length === 0) {
+                document.getElementById('testimonials').classList.add('d-none');
+                return;
+            }
+            document.getElementById('test-title').innerText = t.title;
+            document.getElementById('test-subtitle').innerText = t.subtitle;
+            
+            const c = document.getElementById('testimonial-container');
+            t.items.forEach((item, i) => {
+                let stars = '';
+                for(let j=0; j<item.rating; j++) stars += '<i class="bi bi-star-fill text-warning"></i>';
+                
+                c.innerHTML += `
+                    <div class="carousel-item ${i===0?'active':''}">
+                        <div class="mx-auto" style="max-width: 700px;">
+                            <img src="${item.image}" class="rounded-circle mb-4 border border-4 border-primary border-opacity-25" style="width: 100px; height: 100px; object-fit: cover;" alt="${item.name}">
+                            <h4 class="fst-italic mb-4 text-muted">"${item.review}"</h4>
+                            <div class="mb-3">${stars}</div>
+                            <h5 class="fw-bold mb-1">${item.name}</h5>
+                            <p class="small text-muted mb-0">${item.designation} <span class="badge bg-secondary ms-2">${item.country}</span></p>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Render Client Logos
+        function renderLogos() {
+            const l = siteData.clientLogos;
+            if (!l || !l.logos || l.logos.length === 0) {
+                document.getElementById('clients').classList.add('d-none');
+                return;
+            }
+            document.getElementById('clients-title').innerText = l.title;
+            const c = document.getElementById('logos-container');
+            
+            let logosHTML = l.logos.map(logo => `<img src="${logo}" alt="Client Logo">`).join('');
+            // Double the logos for infinite scroll illusion
+            c.innerHTML = logosHTML + logosHTML + logosHTML;
+        }
+
+        // Render FAQ
+        function renderFAQ() {
+            const faq = siteData.faq;
+            document.getElementById('faq-title').innerText = faq.title;
+            document.getElementById('faq-subtitle').innerText = faq.subtitle;
+            
+            const c = document.getElementById('faqAccordion');
+            faq.items.forEach((item, i) => {
+                c.innerHTML += `
+                    <div class="accordion-item bg-transparent" style="border-color: var(--glass-border);">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button ${i!==0?'collapsed':''} bg-transparent fw-bold text-body" type="button" data-bs-toggle="collapse" data-bs-target="#faq${i}" style="box-shadow: none;">
+                                ${item.question}
+                            </button>
+                        </h2>
+                        <div id="faq${i}" class="accordion-collapse collapse ${i===0?'show':''}" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted small">
+                                ${item.answer}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Render Contact
+        function renderContact() {
+            const c = siteData.contact;
+            const phoneClean = c.phone.replace(/[^0-9+]/g, '');
+            const whatsappClean = c.whatsapp.replace(/[^0-9+]/g, '');
+            
+            document.getElementById('contact-email').innerHTML = `<a href="mailto:${c.email}" class="text-decoration-none text-muted">${c.email}</a>`;
+            document.getElementById('contact-phone').innerHTML = `<a href="tel:${phoneClean}" class="text-decoration-none text-muted">${c.phone}</a>`;
+            document.getElementById('contact-whatsapp').innerHTML = `<a href="https://wa.me/${whatsappClean}" target="_blank" class="text-decoration-none text-muted">${c.whatsapp}</a>`;
+        }
+
+        // Render Footer
+        function renderFooter() {
+            const f = siteData.footer;
+            const c = siteData.contact;
+            
+            document.getElementById('footer-desc').innerText = f.description;
+            document.getElementById('footer-address').innerText = c.address;
+            document.getElementById('footer-hours').innerText = c.businessHours;
+            document.getElementById('footer-contact-cta').innerText = f.contactInfo;
+            document.getElementById('footer-copyright').innerText = f.copyright;
+
+            const links = document.getElementById('footer-links');
+            f.quickLinks.forEach(link => {
+                links.innerHTML += `<li class="mb-2"><a href="${link.link}" class="text-decoration-none small"><i class="bi bi-chevron-right me-1 small"></i>${link.label}</a></li>`;
+            });
+
+            const social = document.getElementById('footer-social');
+            siteData.social.forEach(s => {
+                social.innerHTML += `<a href="${s.url}" class="text-white fs-5"><i class="${s.icon}"></i></a>`;
+            });
+        }
+
+        // Render Legal
+        function renderLegal() {
+            const l = siteData.legal;
+            if(!l) return;
+            
+            // Privacy
+            document.getElementById('privacy-title').innerText = l.privacy.title;
+            const pContent = document.getElementById('privacy-content');
+            l.privacy.sections.forEach(s => {
+                pContent.innerHTML += `<h5 class="fw-bold mt-4 mb-2 text-primary">${s.heading}</h5><p class="text-muted">${s.content}</p>`;
+            });
+
+            // Terms
+            document.getElementById('terms-title').innerText = l.terms.title;
+            const tContent = document.getElementById('terms-content');
+            l.terms.sections.forEach(s => {
+                tContent.innerHTML += `<h5 class="fw-bold mt-4 mb-2 text-primary">${s.heading}</h5><p class="text-muted">${s.content}</p>`;
+            });
+
+            // Cookies
+            document.getElementById('cookies-title').innerText = l.cookies.title;
+            const cContent = document.getElementById('cookies-content');
+            l.cookies.sections.forEach(s => {
+                cContent.innerHTML += `<h5 class="fw-bold mt-4 mb-2 text-primary">${s.heading}</h5><p class="text-muted">${s.content}</p>`;
+            });
+        }
+
+        // Scroll Effects
+        window.addEventListener('scroll', () => {
+            const scrollPx = document.documentElement.scrollTop;
+            const winHeightPx = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrollLen = scrollPx / winHeightPx * 100;
+            document.getElementById('scrollProgress').style.width = scrollLen + '%';
+
+            const navbar = document.getElementById('navbar');
+            if(scrollPx > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            const backBtn = document.getElementById('backToTop');
+            if(scrollPx > 300) {
+                backBtn.classList.add('show');
+            } else {
+                backBtn.classList.remove('show');
+            }
+        });
+
+        // Initialize App
+        fetchSiteData();
+    </script>
+</body>
+</html>
